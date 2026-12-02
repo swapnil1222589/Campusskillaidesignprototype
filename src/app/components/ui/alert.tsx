@@ -24,7 +24,7 @@ function Alert({
   variant,
   ...props
 }: React.ComponentProps<"div"> & VariantProps<typeof alertVariants>) {
-  return (
+  return ( 
     <div
       data-slot="alert"
       role="alert"
