@@ -1,4 +1,4 @@
-# 🎓 CampusSkill AI — Design Prototype
+# 🎓 CampusSkill AI — Design Prototype 
 
 > A modern AI-powered campus and student career experience designed to help students discover opportunities, build skills, and navigate their academic journey.
 
