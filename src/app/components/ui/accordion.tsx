@@ -1,5 +1,5 @@
 "use client";
-//campus skill ai 
+//campus skill ai design
 import * as React from "react";
 import * as AccordionPrimitive from "@radix-ui/react-accordion";
 import { ChevronDownIcon } from "lucide-react";
