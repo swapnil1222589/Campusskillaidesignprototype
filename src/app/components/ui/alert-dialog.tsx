@@ -20,7 +20,7 @@ function AlertDialogTrigger({
   );
 }
 
-function AlertDialogPortal({
+function AlertDialogPortal({ 
   ...props
 }: React.ComponentProps<typeof AlertDialogPrimitive.Portal>) {
   return (
